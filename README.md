@@ -1,87 +1,47 @@
-<h2 align="center">Hi, I'm Hannah!</h2>
-    
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-    <a href="mailto:hannah.hwang@uwaterloo.ca" target="_blank">
-        <img src="https://img.icons8.com/fluency/48/000000/gmail-new.png" alt="Email" width="40" height="40"/>
-    </a>
-</p>
+## Hi, I'm Hannah
 
+### Currently interested in
 
-<h3 align="left">Skills:</h3>
+- AI coding agents and the skills and tooling around them
+- Developer tooling
+- Data pipelines
+
+### Tech stack
+
 <p>
-<a href="https://www.python.org/" target="_blank">
   <img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</a>
-<a href="https://isocpp.org/" target="_blank">
-  <img alt="C++" src="https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white" />
-</a>
-<a href="https://gcc.gnu.org/" target="_blank">
-  <img alt="C" src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white" />
-</a>
-<a href="https://www.java.com/" target="_blank">
-  <img alt="Java" src="https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white" />
-</a>
-<a href="https://www.javascript.com/" target="_blank">
-  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-</a>
-<a href="https://www.typescriptlang.org/" target="_blank">
+  <img alt="Java" src="https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
   <img alt="TypeScript" src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-</a>
-<a href="https://html.spec.whatwg.org/" target="_blank">
-  <img alt="HTML" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-</a>
-<a href="https://www.racket-lang.org/" target="_blank">
-  <img alt="Racket" src="https://img.shields.io/badge/-Racket-9F1D35?style=flat-square&logo=racket&logoColor=white" />
-</a>
-<a href="https://git-scm.com/" target="_blank">
-  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
+  <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="Ruby" src="https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+  <img alt="C++" src="https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img alt="C" src="https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+  <img alt="Bash" src="https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
+  <img alt="SQL" src="https://img.shields.io/badge/-SQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
+  <br/>
+  <img alt="Ruby on Rails" src="https://img.shields.io/badge/-Ruby_on_Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/-Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img alt="Next.js" src="https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="Angular" src="https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+  <img alt="LangChain" src="https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" />
-</a>
-<a href="https://www.djangoproject.com/" target="_blank">
-  <img alt="Django" src="https://img.shields.io/badge/-Django-20B2AA?style=flat-square&logo=django&logoColor=white" />
-</a>
-<a href="https://www.linux.org/" target="_blank">
+  <img alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img alt="Redis" src="https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <br/>
+  <img alt="AWS" src="https://img.shields.io/badge/-AWS-232F3E?style=flat-square" />
+  <img alt="Azure" src="https://img.shields.io/badge/-Azure-0078D4?style=flat-square" />
+  <img alt="Terraform" src="https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img alt="Jenkins" src="https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" />
+  <img alt="Gradle" src="https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=gradle&logoColor=white" />
   <img alt="Linux" src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-</a>
-<a href="https://www.vim.org/" target="_blank">
-  <img alt="Vim" src="https://img.shields.io/badge/-Vim-019733?style=flat-square&logo=vim&logoColor=white" />
-</a>
-<a href="https://www.langchain.com/" target="_blank">
-  <img alt="LangChain" src="https://img.shields.io/badge/-LangChain-FF9900?style=flat-square&logo=LangChain&logoColor=white" />
-</a>
-<a href="https://jquery.com/" target="_blank">
-  <img alt="jQuery" src="https://img.shields.io/badge/-jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white" />
-</a>
-<a href="https://www.eclipse.org/ide/" target="_blank">
-  <img alt="Eclipse IDE" src="https://img.shields.io/badge/-Eclipse%20IDE-2C2255?style=flat-square&logo=eclipse&logoColor=white" />
-</a>
-<a href="https://getbootstrap.com/" target="_blank">
-  <img alt="Bootstrap" src="https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
-</a>
-<a href="https://tailwindcss.com/" target="_blank">
-  <img alt="Tailwind CSS" src="https://img.shields.io/badge/-Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-</a>
-<a href="https://vercel.com/" target="_blank">
-  <img alt="Vercel" src="https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</a>
-<a href="https://streamlit.io/" target="_blank">
-  <img alt="Streamlit" src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-</a>
-<a href="https://numpy.org/" target="_blank">
-  <img alt="NumPy" src="https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
-</a>
-<a href="https://pandas.pydata.org/" target="_blank">
-  <img alt="Pandas" src="https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
-</a>
-<a href="https://matplotlib.org/" target="_blank">
-  <img alt="Matplotlib" src="https://img.shields.io/badge/-Matplotlib-11557C?style=flat-square&logo=matplotlib&logoColor=white" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
-  <img alt="Drizzle ORM" src="https://img.shields.io/badge/-Drizzle%20ORM-3182CE?style=flat-square&logo=postgresql&logoColor=white" />
-</a>
+  <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img alt="Postman" src="https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
 </p>
 
+### Currently working on
 
+[games.hannahhwang.me](https://games.hannahhwang.me)
